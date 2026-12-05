@@ -6,3 +6,5 @@ tools/drafts/
 debug.log
 tools/archive/
 .ssh/
+
+gui-sock-*
